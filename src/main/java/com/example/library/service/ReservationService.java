@@ -159,7 +159,7 @@ public class ReservationService {
         return slotMapper.countSeatSlots(seatId, date, startSlot, endSlot) == 0;
     }
 
-    @Transactional(rollbackFor = Exception.class)
+    @Transactional(rollbackFor = Exception.class, noRollbackFor = BizException.class)
     public ReservationVO insertReservation(Long userId, SeatRoom room, Seat seat, LocalDate date,
                                            int startSlot, int endSlot) {
         List<TimeSlot> slots = timeSlotMapper.findAll();
