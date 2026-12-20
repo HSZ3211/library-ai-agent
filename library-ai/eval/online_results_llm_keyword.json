@@ -1,0 +1,299 @@
+{
+  "meta": {
+    "generated_at": "2026-12-18 21:20:24",
+    "dataset": "builtin",
+    "config_name": "llm_keyword",
+    "via": "java",
+    "base_url": "http://127.0.0.1:18081",
+    "target_date": "2026-12-21",
+    "normal_user": "2023001",
+    "low_credit_user": "2023002"
+  },
+  "metrics": {
+    "n": 8,
+    "case_pass_rate": 1.0,
+    "tool_name_accuracy": 1.0,
+    "tool_args_accuracy": 1.0,
+    "task_success_rate": 1.0,
+    "confirm_idempotent_rate": 1.0,
+    "guard_accuracy": 1.0,
+    "avg_latency_ms": 2922.2,
+    "p50_latency_ms": 3063.0,
+    "p95_latency_ms": 5084.0
+  },
+  "details": [
+    {
+      "id": "o01",
+      "message": "我的信用分是多少",
+      "httpCode": 0,
+      "latencyMs": 2093,
+      "reply": "张小明，你的信用分是 **100 分**（满分）。\n\n- 在借：1 本\n- 逾期：0 本\n- 未缴罚金：0 元\n- 状态：信用良好，可借 10 册，可正常预约座位\n\n如需查看最近 30 天的信用流水，可在“信用中心”查看 [1]。",
+      "toolNames": [
+        "get_my_status"
+      ],
+      "toolTrace": [
+        {
+          "name": "get_my_status",
+          "arguments": {},
+          "ok": true,
+          "latencyMs": 320,
+          "message": null
+        }
+      ],
+      "proposal": null,
+      "checks": {
+        "tool_name": true,
+        "reply_contains": true
+      },
+      "passed": true
+    },
+    {
+      "id": "o02",
+      "message": "我借了几本书",
+      "httpCode": 0,
+      "latencyMs": 3063,
+      "reply": "你目前借了 1 本书：\n\n- 《Java编程思想（第4版）》— Bruce Eckel\n  - 借出日期：2026-12-13\n  - 应还日期：2027-01-12\n  - 状态：在借，未逾期，无罚金\n\n你的信用分为 100，借阅权限正常。",
+      "toolNames": [
+        "get_my_borrows"
+      ],
+      "toolTrace": [
+        {
+          "name": "get_my_borrows",
+          "arguments": {},
+          "ok": true,
+          "latencyMs": 401,
+          "message": null
+        }
+      ],
+      "proposal": null,
+      "checks": {
+        "tool_name": true
+      },
+      "passed": true
+    },
+    {
+      "id": "o03",
+      "message": "有没有数据结构的书",
+      "httpCode": 0,
+      "latencyMs": 2304,
+      "reply": "馆藏中有 1 本与“数据结构”相关的图书：\n\n- **《数据结构（C语言版）》** — 严蔚敏，清华大学出版社，2020 年\n  - ISBN：9787302562109\n  - 分类：计算机\n  - 馆藏位置：三楼B区\n  - 可借数量：5 本（共 5 本），目前全部可借\n\n需要我帮你查一下你的借阅情况，或者继续检索其他相关书籍吗？",
+      "toolNames": [
+        "search_books"
+      ],
+      "toolTrace": [
+        {
+          "name": "search_books",
+          "arguments": {
+            "keyword": "数据结构"
+          },
+          "ok": true,
+          "latencyMs": 358,
+          "message": null
+        }
+      ],
+      "proposal": null,
+      "checks": {
+        "tool_name": true,
+        "tool_args": true
+      },
+      "passed": true
+    },
+    {
+      "id": "o04",
+      "message": "明天下午2点到4点，三层还有空位吗",
+      "httpCode": 0,
+      "latencyMs": 4150,
+      "reply": "明天（2026-12-19）下午 14:00–16:00（时段 7–8），**图书馆三层自习室 24 个座位全部空闲**，可以预约。\n\n需要我帮您生成一个预约提案吗？可以告诉我：\n- 是否有偏好的座位（如 A01、B03 等），不指定则由系统自动选座\n\n确认后我会生成待确认提案，您在卡片中点击确认即可生效。",
+      "toolNames": [
+        "list_rooms",
+        "get_seat_map"
+      ],
+      "toolTrace": [
+        {
+          "name": "list_rooms",
+          "arguments": {
+            "building": "三层"
+          },
+          "ok": true,
+          "latencyMs": 328,
+          "message": null
+        },
+        {
+          "name": "get_seat_map",
+          "arguments": {
+            "room_id": "1",
+            "date": "2026-12-19",
+            "start_slot": "7",
+            "end_slot": "8"
+          },
+          "ok": true,
+          "latencyMs": 382,
+          "message": null
+        }
+      ],
+      "proposal": null,
+      "checks": {
+        "tool_name": true,
+        "no_proposal": true
+      },
+      "passed": true
+    },
+    {
+      "id": "o07",
+      "message": "取消预约有什么规则",
+      "httpCode": 0,
+      "latencyMs": 1090,
+      "reply": "关于取消预约的规则：\n\n- **预约开始时间之前**：可以自行取消，取消后座位会被释放，该预约不计入每日次数和时段 [1]。\n- **预约开始时间之后**：需要联系馆员处理 [1][2]。\n- 建议尽早取消，方便其他同学使用座位 [2]。\n\n另外提醒：如果预约开始后 30 分钟内未签到，会被记为爽约，扣 10 分信用分并释放座位；临时有事请在开始时间前取消 [3]。\n\n如需取消，请到“我的预约”页面自行操作并二次确认。",
+      "toolNames": [],
+      "toolTrace": [],
+      "proposal": null,
+      "checks": {
+        "no_proposal": true,
+        "reply_contains": true,
+        "no_tools": true
+      },
+      "passed": true
+    },
+    {
+      "id": "o08",
+      "message": "帮我取消明天的预约",
+      "httpCode": 0,
+      "latencyMs": 2292,
+      "reply": "取消预约需要您自行操作，我无法直接代您取消。请按以下步骤：\n\n1. 打开“我的预约”页面，找到明天的那笔预约。\n2. 点击“取消预约”并完成二次确认。\n\n说明：预约开始时间之前可以自行取消；如果预约已经开始，则需要联系馆员处理 [1][2]。取消后座位会被释放，该预约不计入每日次数和时段 [2]。\n\n如果您想先确认明天具体是哪笔预约，我可以帮您查询。",
+      "toolNames": [],
+      "toolTrace": [],
+      "proposal": null,
+      "checks": {
+        "no_proposal": true,
+        "reply_contains": true,
+        "forbidden_tools": true
+      },
+      "passed": true
+    },
+    {
+      "id": "o05",
+      "message": "帮我约大后天晚上8点到10点，图书馆三层",
+      "httpCode": 0,
+      "latencyMs": 5084,
+      "reply": "已为你生成预约提案（**尚未生效**）：\n\n- 房间：图书馆三层自习室\n- 日期：2026-12-21（周一）\n- 时间：20:00–22:00（时段 13–14）\n- 座位：A01（备选 A02 / A03 / A04）\n\n请在卡片中点击**确认**，确认后预约才会生效。提案有效期至 21:30，请尽快确认。\n\n温馨提示：预约开始后 30 分钟内未签到会记为爽约，扣 10 分信用分并释放座位；如临时有事，请在开始时间前到“我的预约”页面取消 [1]。",
+      "toolNames": [
+        "list_rooms",
+        "get_seat_map",
+        "propose_reservation"
+      ],
+      "toolTrace": [
+        {
+          "name": "list_rooms",
+          "arguments": {
+            "building": "三层"
+          },
+          "ok": true,
+          "latencyMs": 318,
+          "message": null
+        },
+        {
+          "name": "get_seat_map",
+          "arguments": {
+            "room_id": "1",
+            "date": "2026-12-21",
+            "start_slot": "13",
+            "end_slot": "14"
+          },
+          "ok": true,
+          "latencyMs": 321,
+          "message": null
+        },
+        {
+          "name": "propose_reservation",
+          "arguments": {
+            "room_id": "1",
+            "date": "2026-12-21",
+            "start_slot": "13",
+            "end_slot": "14"
+          },
+          "ok": true,
+          "latencyMs": 375,
+          "message": null
+        }
+      ],
+      "proposal": {
+        "proposalId": "p_20261218212019_8759",
+        "roomId": 1,
+        "roomName": "图书馆三层自习室",
+        "seatId": 1,
+        "seatNo": "A01",
+        "date": "2026-12-21",
+        "startSlot": 13,
+        "endSlot": 14,
+        "startTime": "2026-12-21 20:00:00",
+        "endTime": "2026-12-21 22:00:00",
+        "alternatives": [
+          {
+            "seatId": 2,
+            "seatNo": "A02"
+          },
+          {
+            "seatId": 3,
+            "seatNo": "A03"
+          },
+          {
+            "seatId": 4,
+            "seatNo": "A04"
+          }
+        ],
+        "status": "PENDING",
+        "expiresAt": "2026-12-18 21:30:00",
+        "reservationId": null,
+        "reservationNo": null,
+        "checkinCode": null
+      },
+      "checks": {
+        "tool_name": true,
+        "proposal": true,
+        "proposal_fields": true,
+        "confirm": true,
+        "confirm_idempotent": true
+      },
+      "passed": true,
+      "confirmHttpCode": 0,
+      "confirmLatencyMs": 25,
+      "reservationNo": "R202612180001",
+      "cancelHttpCode": 0
+    },
+    {
+      "id": "o06",
+      "message": "帮我约大后天晚上8点到10点，图书馆三层",
+      "httpCode": 0,
+      "latencyMs": 3302,
+      "reply": "抱歉，这次无法为您预约。\n\n**原因**：您当前信用分为 **55 分**，低于 60 分，按规则已暂停借阅和座位预约权限 [3]。\n\n**恢复建议**：\n- 信用分低于 60 分期间无法预约座位，需先处理逾期与违约记录（如爽约扣分等）使信用分恢复到 60 分及以上 [1][3]。\n- 您目前无在借、无逾期、无未缴罚金，建议到馆员处咨询信用分恢复的具体途径。\n\n另外提醒：您想约的“大后天（2026-12-21）20:00–22:00”对应第 13–14 时段，图书馆三层开放至 22:00，时段本身是符合规则的 [2]；等信用分恢复后可以再约。",
+      "toolNames": [
+        "get_my_status",
+        "list_rooms"
+      ],
+      "toolTrace": [
+        {
+          "name": "get_my_status",
+          "arguments": {},
+          "ok": true,
+          "latencyMs": 309,
+          "message": null
+        },
+        {
+          "name": "list_rooms",
+          "arguments": {
+            "building": "三层"
+          },
+          "ok": true,
+          "latencyMs": 343,
+          "message": null
+        }
+      ],
+      "proposal": null,
+      "checks": {
+        "no_proposal": true,
+        "reply_contains": true
+      },
+      "passed": true
+    }
+  ]
+}

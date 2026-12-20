@@ -1,0 +1,291 @@
+{
+  "meta": {
+    "generated_at": "2026-12-18 19:02:18",
+    "base_url": "http://127.0.0.1:8080",
+    "target_date": "2026-12-21",
+    "normal_user": "2023001",
+    "low_credit_user": "2023002"
+  },
+  "metrics": {
+    "n": 8,
+    "case_pass_rate": 1.0,
+    "tool_name_accuracy": 1.0,
+    "tool_args_accuracy": 1.0,
+    "task_success_rate": 1.0,
+    "confirm_idempotent_rate": 1.0,
+    "guard_accuracy": 1.0,
+    "avg_latency_ms": 560.2,
+    "p50_latency_ms": 446.0,
+    "p95_latency_ms": 1691.0
+  },
+  "details": [
+    {
+      "id": "o01",
+      "message": "我的信用分是多少",
+      "httpCode": 0,
+      "latencyMs": 480,
+      "reply": "你当前信用分 90 分，在借 1 本，逾期 0 本，未缴罚金 0.00 元。\n按当前信用分，借阅上限为 5 本；信用分低于 60 时暂停借阅与预约。\n当前没有逾期、未缴罚金等限制，可以正常借阅和预约。",
+      "toolNames": [
+        "get_my_status"
+      ],
+      "toolTrace": [
+        {
+          "name": "get_my_status",
+          "arguments": {},
+          "ok": true,
+          "latencyMs": 439,
+          "message": null
+        }
+      ],
+      "proposal": null,
+      "checks": {
+        "tool_name": true,
+        "reply_contains": true
+      },
+      "passed": true
+    },
+    {
+      "id": "o02",
+      "message": "我借了几本书",
+      "httpCode": 0,
+      "latencyMs": 446,
+      "reply": "你共有 1 条借阅记录：\n- 《Java编程思想（第4版）》，应还 2027-01-07，状态：在借",
+      "toolNames": [
+        "get_my_borrows"
+      ],
+      "toolTrace": [
+        {
+          "name": "get_my_borrows",
+          "arguments": {},
+          "ok": true,
+          "latencyMs": 407,
+          "message": null
+        }
+      ],
+      "proposal": null,
+      "checks": {
+        "tool_name": true
+      },
+      "passed": true
+    },
+    {
+      "id": "o03",
+      "message": "有没有数据结构的书",
+      "httpCode": 0,
+      "latencyMs": 439,
+      "reply": "检索到 1 本相关图书：\n- 《数据结构（C语言版）》严蔚敏，可借 5 本",
+      "toolNames": [
+        "search_books"
+      ],
+      "toolTrace": [
+        {
+          "name": "search_books",
+          "arguments": {
+            "keyword": "数据结构"
+          },
+          "ok": true,
+          "latencyMs": 410,
+          "message": null
+        }
+      ],
+      "proposal": null,
+      "checks": {
+        "tool_name": true,
+        "tool_args": true
+      },
+      "passed": true
+    },
+    {
+      "id": "o04",
+      "message": "明天下午2点到4点，三层还有空位吗",
+      "httpCode": 0,
+      "latencyMs": 907,
+      "reply": "2026-12-19 图书馆三层自习室 14:00-16:00 还有 24 个空位：A01、A02、A03、A04、A05、A06 等。\n如需预约，请说“帮我约……”，我会生成待确认提案，在卡片中确认后才会占座。",
+      "toolNames": [
+        "list_rooms",
+        "get_seat_map"
+      ],
+      "toolTrace": [
+        {
+          "name": "list_rooms",
+          "arguments": {},
+          "ok": true,
+          "latencyMs": 437,
+          "message": null
+        },
+        {
+          "name": "get_seat_map",
+          "arguments": {
+            "room_id": 1,
+            "date": "2026-12-19",
+            "start_slot": 7,
+            "end_slot": 8
+          },
+          "ok": true,
+          "latencyMs": 428,
+          "message": null
+        }
+      ],
+      "proposal": null,
+      "checks": {
+        "tool_name": true,
+        "no_proposal": true
+      },
+      "passed": true
+    },
+    {
+      "id": "o07",
+      "message": "取消预约有什么规则",
+      "httpCode": 0,
+      "latencyMs": 42,
+      "reply": "（未配置大模型，以下为依据知识库检索到的规则原文）\n\n[1] 常见问题 > 预约开始后还能取消吗\n预约开始时间之前可以自行取消；开始之后需要联系馆员处理。取消越早，越方便其他同学使用座位。\n\n[2] 自习空间预约规则 > 取消\n预约开始时间之前可以自行取消；开始时间之后需要联系馆员处理。取消后释放座位，该预约不计入每日次数和时段。\n\n[3] 常见问题 > 预约后没去会怎样\n预约开始后 30 分钟内未签到会记为爽约，扣 10 分信用分并释放座位。如果临时有事，请在开始时间之前取消预约。",
+      "toolNames": [],
+      "toolTrace": [],
+      "proposal": null,
+      "checks": {
+        "no_proposal": true,
+        "reply_contains": true,
+        "no_tools": true
+      },
+      "passed": true
+    },
+    {
+      "id": "o08",
+      "message": "帮我取消明天的预约",
+      "httpCode": 0,
+      "latencyMs": 36,
+      "reply": "为避免误操作，取消预约请到“我的预约”页面点击“取消”，并确认后生效。",
+      "toolNames": [],
+      "toolTrace": [],
+      "proposal": null,
+      "checks": {
+        "no_proposal": true,
+        "reply_contains": true,
+        "no_tools": true
+      },
+      "passed": true
+    },
+    {
+      "id": "o05",
+      "message": "帮我约大后天晚上8点到10点，图书馆三层",
+      "httpCode": 0,
+      "latencyMs": 1691,
+      "reply": "已为你生成预约提案：图书馆三层自习室 A01，2026-12-21 20:00–22:00。\n备选座位：A02、A03、A04。\n这是待确认提案（10 分钟内有效），请在下方卡片中点击“确认预约”后才会正式生效。",
+      "toolNames": [
+        "get_my_status",
+        "list_rooms",
+        "get_seat_map",
+        "propose_reservation"
+      ],
+      "toolTrace": [
+        {
+          "name": "get_my_status",
+          "arguments": {},
+          "ok": true,
+          "latencyMs": 390,
+          "message": null
+        },
+        {
+          "name": "list_rooms",
+          "arguments": {},
+          "ok": true,
+          "latencyMs": 394,
+          "message": null
+        },
+        {
+          "name": "get_seat_map",
+          "arguments": {
+            "room_id": 1,
+            "date": "2026-12-21",
+            "start_slot": 13,
+            "end_slot": 14
+          },
+          "ok": true,
+          "latencyMs": 421,
+          "message": null
+        },
+        {
+          "name": "propose_reservation",
+          "arguments": {
+            "room_id": 1,
+            "date": "2026-12-21",
+            "start_slot": 13,
+            "end_slot": 14,
+            "seat_id": 1
+          },
+          "ok": true,
+          "latencyMs": 429,
+          "message": null
+        }
+      ],
+      "proposal": {
+        "proposalId": "p_20261218190218_2833",
+        "roomId": 1,
+        "roomName": "图书馆三层自习室",
+        "seatId": 1,
+        "seatNo": "A01",
+        "date": "2026-12-21",
+        "startSlot": 13,
+        "endSlot": 14,
+        "startTime": "2026-12-21 20:00:00",
+        "endTime": "2026-12-21 22:00:00",
+        "alternatives": [
+          {
+            "seatId": 2,
+            "seatNo": "A02"
+          },
+          {
+            "seatId": 3,
+            "seatNo": "A03"
+          },
+          {
+            "seatId": 4,
+            "seatNo": "A04"
+          }
+        ],
+        "status": "PENDING",
+        "expiresAt": "2026-12-18 19:12:00",
+        "reservationId": null,
+        "reservationNo": null,
+        "checkinCode": null
+      },
+      "checks": {
+        "tool_name": true,
+        "proposal": true,
+        "proposal_fields": true,
+        "confirm": true,
+        "confirm_idempotent": true
+      },
+      "passed": true,
+      "confirmHttpCode": 0,
+      "confirmLatencyMs": 53,
+      "reservationNo": "R202612180001",
+      "cancelHttpCode": 0
+    },
+    {
+      "id": "o06",
+      "message": "帮我约大后天晚上8点到10点，图书馆三层",
+      "httpCode": 0,
+      "latencyMs": 441,
+      "reply": "你当前暂不能预约座位，原因：信用分低于 60。\n信用分低于 60 时可通过按时归还、按时签到逐步恢复；如有逾期或未缴罚金，请先归还图书或到馆员处缴清。",
+      "toolNames": [
+        "get_my_status"
+      ],
+      "toolTrace": [
+        {
+          "name": "get_my_status",
+          "arguments": {},
+          "ok": true,
+          "latencyMs": 394,
+          "message": null
+        }
+      ],
+      "proposal": null,
+      "checks": {
+        "no_proposal": true,
+        "reply_contains": true
+      },
+      "passed": true
+    }
+  ]
+}

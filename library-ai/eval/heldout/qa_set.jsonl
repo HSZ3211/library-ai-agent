@@ -1,0 +1,70 @@
+{"id": "hq01", "question": "本科生一次可以借多少本书，借多久？", "category": "借阅", "expected": [{"source": "borrow_rules.md", "section": "借阅期限"}], "keywords": ["10册", "30天"]}
+{"id": "hq02", "question": "研究生借书能借多长时间？", "category": "借阅", "expected": [{"source": "borrow_rules.md", "section": "借阅期限"}], "keywords": ["90天"]}
+{"id": "hq03", "question": "本科生能借几本文学类图书？", "category": "借阅", "expected": [{"source": "borrow_rules.md", "section": "借阅上限"}, {"source": "faq.md", "section": "为什么不能借书"}], "keywords": ["3册"]}
+{"id": "hq04", "question": "研究生最多可以借几本文学类图书，借期多久？", "category": "借阅", "expected": [{"source": "borrow_rules.md", "section": "借阅期限"}], "keywords": ["5册", "30天"]}
+{"id": "hq05", "question": "寒暑假期间到期的图书什么时候还？", "category": "借阅", "expected": [{"source": "borrow_rules.md", "section": "借阅期限"}], "keywords": ["新学期开学", "10天"]}
+{"id": "hq06", "question": "放假前已经到期的书会自动顺延吗？", "category": "借阅", "expected": [{"source": "borrow_rules.md", "section": "借阅期限"}], "keywords": ["不能自动延期", "假期连续计算超期时间"]}
+{"id": "hq07", "question": "续借期限是多少天？", "category": "借阅", "expected": [{"source": "borrow_rules.md", "section": "续借规则"}, {"source": "faq.md", "section": "如何续借图书"}], "keywords": ["30天"]}
+{"id": "hq08", "question": "续借要提前几天办理？", "category": "借阅", "expected": [{"source": "borrow_rules.md", "section": "续借规则"}], "keywords": ["到期前10天内"]}
+{"id": "hq09", "question": "文学类图书可以续借吗？", "category": "借阅", "expected": [{"source": "borrow_rules.md", "section": "续借规则"}, {"source": "faq.md", "section": "如何续借图书"}], "keywords": ["文学类图书不得续借"]}
+{"id": "hq10", "question": "在哪里可以办理续借？", "category": "借阅", "expected": [{"source": "borrow_rules.md", "section": "续借规则"}], "keywords": ["我的图书馆", "服务台"]}
+{"id": "hq11", "question": "想借的书都借出去了，可以预约吗？", "category": "借阅", "expected": [{"source": "borrow_rules.md", "section": "图书预约"}], "keywords": ["服务台", "3册", "5天"]}
+{"id": "hq12", "question": "预约的图书到馆后能保留几天？", "category": "借阅", "expected": [{"source": "borrow_rules.md", "section": "图书预约"}], "keywords": ["5天"]}
+{"id": "hq13", "question": "图书快到期会有提醒吗？", "category": "借阅", "expected": [{"source": "borrow_rules.md", "section": "催还提醒"}], "keywords": ["Email", "到期提醒邮件"]}
+{"id": "hq14", "question": "还书需要刷校园卡吗？", "category": "借阅", "expected": [{"source": "borrow_rules.md", "section": "借阅与归还流程"}, {"source": "reader_card.md", "section": "读者入馆须知"}], "keywords": ["还书时无需出示校园卡"]}
+{"id": "hq15", "question": "超期占用费每天多少钱，最多交多少？", "category": "借阅", "expected": [{"source": "borrow_rules.md", "section": "逾期罚金"}, {"source": "faq.md", "section": "逾期费怎么算"}], "keywords": ["0.1元", "累计不超过书价"]}
+{"id": "hq16", "question": "欠款达到多少会锁定借阅权限？", "category": "借阅", "expected": [{"source": "borrow_rules.md", "section": "借阅上限"}, {"source": "borrow_rules.md", "section": "逾期罚金"}, {"source": "credit_rules.md", "section": "信用等级与权限"}], "keywords": ["1元", "5元"]}
+{"id": "hq17", "question": "图书丢失后按原版赔偿要交什么费用？", "category": "借阅", "expected": [{"source": "borrow_rules.md", "section": "图书丢失赔偿"}], "keywords": ["5元", "芯片和加工费"]}
+{"id": "hq18", "question": "书丢了又无法赔原版书，怎么赔款？", "category": "借阅", "expected": [{"source": "borrow_rules.md", "section": "图书丢失赔偿"}], "keywords": ["3-5倍", "5-10倍"]}
+{"id": "hq19", "question": "借阅达到上限后还能续借吗？", "category": "借阅", "expected": [{"source": "borrow_rules.md", "section": "借阅限制"}], "keywords": ["也不能续借"]}
+{"id": "hq20", "question": "归还图书会不会受借阅限制影响？", "category": "借阅", "expected": [{"source": "borrow_rules.md", "section": "借阅限制"}], "keywords": ["归还图书不受上述限制"]}
+{"id": "hq21", "question": "信用分最低是多少，最高是多少？", "category": "信用", "expected": [{"source": "credit_rules.md", "section": "初始分与范围"}], "keywords": ["0至100", "100分"]}
+{"id": "hq22", "question": "图书逾期一天扣多少信用分？", "category": "信用", "expected": [{"source": "credit_rules.md", "section": "扣分规则"}], "keywords": ["2分"]}
+{"id": "hq23", "question": "同一笔借阅逾期最多扣多少分？", "category": "信用", "expected": [{"source": "credit_rules.md", "section": "扣分规则"}], "keywords": ["20分"]}
+{"id": "hq24", "question": "预约座位爽约一次扣几分？", "category": "信用", "expected": [{"source": "credit_rules.md", "section": "扣分规则"}, {"source": "reservation_rules.md", "section": "爽约"}], "keywords": ["10分"]}
+{"id": "hq25", "question": "按时签到能加信用分吗？", "category": "信用", "expected": [{"source": "credit_rules.md", "section": "加分规则"}], "keywords": ["1分"]}
+{"id": "hq26", "question": "每天最多能加多少信用分？", "category": "信用", "expected": [{"source": "credit_rules.md", "section": "加分规则"}], "keywords": ["2分"]}
+{"id": "hq27", "question": "信用分不到60分还能借书或约座吗？", "category": "信用", "expected": [{"source": "credit_rules.md", "section": "信用等级与权限"}], "keywords": ["暂停借阅和座位预约"]}
+{"id": "hq28", "question": "管理员调整信用分一次最多能调多少？", "category": "信用", "expected": [{"source": "credit_rules.md", "section": "人工调整"}], "keywords": ["-20", "20分"]}
+{"id": "hq29", "question": "在信用中心能看到哪些内容？", "category": "信用", "expected": [{"source": "credit_rules.md", "section": "查询信用分"}], "keywords": ["信用中心", "最近30天"]}
+{"id": "hq30", "question": "座位可以提前几天预约？", "category": "预约", "expected": [{"source": "reservation_rules.md", "section": "可预约日期"}, {"source": "faq.md", "section": "可以预约 7 天以后的座位吗"}], "keywords": ["7天", "第6天"]}
+{"id": "hq31", "question": "每天的预约时段从几点到几点？", "category": "预约", "expected": [{"source": "reservation_rules.md", "section": "时段划分"}], "keywords": ["14", "08:00", "22:00"]}
+{"id": "hq32", "question": "单次预约最多能连续选几个时段？", "category": "预约", "expected": [{"source": "reservation_rules.md", "section": "预约时长与每日限额"}, {"source": "faq.md", "section": "可以一次预约很长时间吗"}], "keywords": ["4个时段"]}
+{"id": "hq33", "question": "每天最多能预约多少次、几个时段？", "category": "预约", "expected": [{"source": "reservation_rules.md", "section": "预约时长与每日限额"}, {"source": "faq.md", "section": "可以一次预约很长时间吗"}], "keywords": ["2次", "6个时段"]}
+{"id": "hq34", "question": "同一天的两笔预约时间可以重叠吗？", "category": "预约", "expected": [{"source": "reservation_rules.md", "section": "预约时长与每日限额"}], "keywords": ["不能有时段重叠"]}
+{"id": "hq35", "question": "预约签到最晚什么时候？", "category": "预约", "expected": [{"source": "reservation_rules.md", "section": "签到"}, {"source": "faq.md", "section": "签到码在哪里看"}], "keywords": ["30分钟", "签到码"]}
+{"id": "hq36", "question": "签到码是几位数字？", "category": "预约", "expected": [{"source": "reservation_rules.md", "section": "签到"}, {"source": "faq.md", "section": "签到码在哪里看"}], "keywords": ["6位", "签到码"]}
+{"id": "hq37", "question": "预约开始前怎么取消？", "category": "预约", "expected": [{"source": "reservation_rules.md", "section": "取消"}, {"source": "faq.md", "section": "预约开始后还能取消吗"}], "keywords": ["开始时间之前", "自行取消"]}
+{"id": "hq38", "question": "到了预约时间还没签到会有什么后果？", "category": "预约", "expected": [{"source": "reservation_rules.md", "section": "爽约"}, {"source": "faq.md", "section": "预约后没去会怎样"}], "keywords": ["30分钟", "10分", "违约记录"]}
+{"id": "hq39", "question": "三层和四层自习室开放到几点？", "category": "预约", "expected": [{"source": "reservation_rules.md", "section": "房间开放时间"}], "keywords": ["08:00", "22:00"]}
+{"id": "hq40", "question": "教学楼A201自习室几点开放？", "category": "预约", "expected": [{"source": "reservation_rules.md", "section": "房间开放时间"}], "keywords": ["A201", "08:00", "22:00"]}
+{"id": "hq41", "question": "确认提案时座位被别人占了怎么办？", "category": "预约", "expected": [{"source": "reservation_rules.md", "section": "座位冲突"}, {"source": "faq.md", "section": "座位被占了怎么办"}], "keywords": ["备选座位", "换一个座位"]}
+{"id": "hq42", "question": "同一座位同一时段可以两个人同时预约吗？", "category": "预约", "expected": [{"source": "reservation_rules.md", "section": "座位冲突"}], "keywords": ["只能被一人预约", "唯一索引"]}
+{"id": "hq43", "question": "图书馆周日到周四几点开门、几点关门？", "category": "开放时间", "expected": [{"source": "opening_hours.md", "section": "开架阅览区"}], "keywords": ["7:00", "22:00", "21:30"]}
+{"id": "hq44", "question": "周五和周六开架阅览区开放时间？", "category": "开放时间", "expected": [{"source": "opening_hours.md", "section": "开架阅览区"}], "keywords": ["7:00", "17:00"]}
+{"id": "hq45", "question": "期刊阅览室在哪个房间，什么时候开放？", "category": "开放时间", "expected": [{"source": "opening_hours.md", "section": "期刊阅览室"}], "keywords": ["201室", "周一至周五"]}
+{"id": "hq46", "question": "书目查询处在哪里？", "category": "开放时间", "expected": [{"source": "opening_hours.md", "section": "书目查询"}], "keywords": ["一楼检索大厅", "电梯厅"]}
+{"id": "hq47", "question": "总服务台在什么位置？", "category": "开放时间", "expected": [{"source": "opening_hours.md", "section": "总服务台"}], "keywords": ["一楼南区", "咨询"]}
+{"id": "hq48", "question": "密集书库现在开放了吗？", "category": "开放时间", "expected": [{"source": "opening_hours.md", "section": "密集书库"}], "keywords": ["暂未开放"]}
+{"id": "hq49", "question": "法定节假日和寒假图书馆开放吗？", "category": "开放时间", "expected": [{"source": "opening_hours.md", "section": "节假日与寒暑假闭馆"}], "keywords": ["法定节假日", "寒假闭馆"]}
+{"id": "hq50", "question": "闭馆期间到期的图书怎么办？", "category": "开放时间", "expected": [{"source": "opening_hours.md", "section": "节假日与寒暑假闭馆"}], "keywords": ["自动延期至开馆后归还"]}
+{"id": "hq51", "question": "新生什么时候能开通校园卡的图书馆功能？", "category": "读者服务", "expected": [{"source": "reader_card.md", "section": "开通读者服务功能"}], "keywords": ["新生报到注册后", "统一开通"]}
+{"id": "hq52", "question": "新入职的教职工怎么开通读者服务？", "category": "读者服务", "expected": [{"source": "reader_card.md", "section": "开通读者服务功能"}], "keywords": ["信息服务部", "校园卡"]}
+{"id": "hq53", "question": "进图书馆一定要刷自己的校园卡吗？", "category": "读者服务", "expected": [{"source": "reader_card.md", "section": "读者入馆须知"}], "keywords": ["本人校园卡", "刷卡入馆"]}
+{"id": "hq54", "question": "“我的图书馆”的用户名和初始密码是什么？", "category": "读者服务", "expected": [{"source": "reader_card.md", "section": "登录“我的图书馆”"}], "keywords": ["证件号", "身份证号码后六位"]}
+{"id": "hq55", "question": "在“我的图书馆”里挂失读者证能冻结校园卡消费吗？", "category": "读者服务", "expected": [{"source": "reader_card.md", "section": "校园卡挂失与解挂"}], "keywords": ["只能冻结图书馆服务功能", "对校园卡其它功能无效"]}
+{"id": "hq56", "question": "校园卡挂失前借的书谁负责还？", "category": "读者服务", "expected": [{"source": "reader_card.md", "section": "校园卡挂失与解挂"}], "keywords": ["挂失前所有被借图书均由读者本人负责归还"]}
+{"id": "hq57", "question": "毕业离校时注销校园卡需要满足什么条件？", "category": "读者服务", "expected": [{"source": "reader_card.md", "section": "校园卡注销"}], "keywords": ["还清所借图书", "结清教材款"]}
+{"id": "hq58", "question": "教工校园卡有效期是多少年？", "category": "读者服务", "expected": [{"source": "reader_card.md", "section": "校园卡延期"}], "keywords": ["20年"]}
+{"id": "hq59", "question": "休学延期毕业了，校园卡怎么办？", "category": "读者服务", "expected": [{"source": "reader_card.md", "section": "校园卡延期"}], "keywords": ["校园卡延期", "有效证件"]}
+{"id": "hq60", "question": "图书馆里可以带食品进去吗？", "category": "阅览规则", "expected": [{"source": "reading_area_rules.md", "section": "读者须知"}, {"source": "reading_area_rules.md", "section": "阅览区管理规则"}], "keywords": ["勿携带食品进馆"]}
+{"id": "hq61", "question": "在阅览区一次可以取几本书刊？", "category": "阅览规则", "expected": [{"source": "reading_area_rules.md", "section": "馆内阅览"}], "keywords": ["一次只取一本书刊"]}
+{"id": "hq62", "question": "自习室可以占座吗，占座物品会怎么处理？", "category": "阅览规则", "expected": [{"source": "reading_area_rules.md", "section": "阅览区管理规则"}], "keywords": ["不得以任何方式占座", "占座物品将被清除"]}
+{"id": "hq63", "question": "在阅览区可以穿背心、拖鞋吗？", "category": "阅览规则", "expected": [{"source": "reading_area_rules.md", "section": "阅览区管理规则"}], "keywords": ["禁止穿背心、拖鞋"]}
+{"id": "hq64", "question": "期刊阅览室一次能取几本期刊？", "category": "阅览规则", "expected": [{"source": "reading_area_rules.md", "section": "期刊阅览室使用规则"}], "keywords": ["限选一册", "放回原处"]}
+{"id": "hq65", "question": "期刊阅览室可以带茶杯和雨具进去吗？", "category": "阅览规则", "expected": [{"source": "reading_area_rules.md", "section": "期刊阅览室使用规则"}], "keywords": ["餐具、茶杯、食品、雨具等严禁带入"]}
+{"id": "hq66", "question": "期刊阅览室可以当自习室用吗？", "category": "阅览规则", "expected": [{"source": "reading_area_rules.md", "section": "期刊阅览室使用规则"}], "keywords": ["非专用自习室", "禁止占座、自习"]}
+{"id": "hq67", "question": "在图书上乱涂乱画怎么处罚？", "category": "阅览规则", "expected": [{"source": "reading_area_rules.md", "section": "违章处理办法：污损图书"}], "keywords": ["每污损一页罚款0.1元"]}
+{"id": "hq68", "question": "故意撕毁书标按什么处理？", "category": "阅览规则", "expected": [{"source": "reading_area_rules.md", "section": "违章处理办法：污损图书"}], "keywords": ["按窃书处理"]}
+{"id": "hq69", "question": "冒用别人校园卡借书会怎么处理？", "category": "阅览规则", "expected": [{"source": "reading_area_rules.md", "section": "违章处理办法：冒用他人证件"}], "keywords": ["违章记录", "按窃书行为处理"]}
+{"id": "hq70", "question": "在图书馆损坏桌椅等设施怎么赔？", "category": "阅览规则", "expected": [{"source": "reading_area_rules.md", "section": "违章处理办法：其它违规行为"}], "keywords": ["按价赔偿"]}

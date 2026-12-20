@@ -1,0 +1,1402 @@
+{
+  "deepseek-chat|hq05|97653bc351443779": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明寒暑假到期图书延期至新学期开学、开学后10天内还清不算超期，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:05"
+  },
+  "deepseek-chat|hq02|d2032f360e55d3fd": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确给出研究生一般图书借期90天，并补充文学类图书30天等细节，与关键事实一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:05"
+  },
+  "deepseek-chat|hq04|67af46bc7d6bc43c": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确给出研究生文学类图书最多5册、借期30天，与关键事实一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:05"
+  },
+  "deepseek-chat|hq01|7d2bd4c1afc953f1": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确给出本科生最大借阅量10册、借期30天，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:05"
+  },
+  "deepseek-chat|hq06|05fae5fa2196d5ce": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明放假前到期的图书不能自动延期，且假期连续计算超期时间，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:05"
+  },
+  "deepseek-chat|hq08|e29fa98eb6052e86": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明续借须在到期前10天内办理，与关键事实一致，并补充了续借期限及限制条件。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:05"
+  },
+  "deepseek-chat|hq09|41177369dfd1b812": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明文学类图书不得续借，与关键事实一致，并补充了续借规则细节。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:05"
+  },
+  "deepseek-chat|hq10|da261d240209267a": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明可在“我的图书馆”或服务台办理续借，完整覆盖了两个关键地点。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:05"
+  },
+  "deepseek-chat|hq03|0d45f00fac76258c": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明本科生文学类图书最多可借3册，与关键事实一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:05"
+  },
+  "deepseek-chat|hq07|731ca89b91dde93b": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确给出续借期限为30天，与关键事实一致，并补充了相关办理条件。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:06"
+  },
+  "deepseek-chat|hq11|5f444d1af3fe9046": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明可以预约，并完整覆盖了服务台、最多3册、回馆后保留5天等关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:06"
+  },
+  "deepseek-chat|hq15|b1a294db0a300d93": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确给出每天0.1元、累计不超过书价，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:06"
+  },
+  "deepseek-chat|hq14|58225822e7bc3ad5": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明还书无需出示校园卡，并补充外借需刷卡及还书办理地点，与关键事实一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:06"
+  },
+  "deepseek-chat|hq13|aa08007594e8ca0d": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明验证Email后会收到图书到期提醒邮件，覆盖了Email和到期提醒邮件两个关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:06"
+  },
+  "deepseek-chat|hq20|05246e8fe3a13cf4": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明归还图书不受借阅限制影响，并补充了限制情形与还书流程，与关键事实一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:06"
+  },
+  "deepseek-chat|hq19|00563dbc1f67633e": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明借阅达到上限后不能续借，与关键事实一致，并补充了相关馆规细节。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:06"
+  },
+  "deepseek-chat|hq16|e0bddea70cb0a1b4": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确给出学生1元、教职工5元的锁定标准，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:06"
+  },
+  "deepseek-chat|hq18|96d50be9d65138cb": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复完整覆盖了中文/影印外文图书3-5倍、原版外文图书5-10倍赔款的关键事实，并补充了办理时限、地点及超期费用等说明，语义正确。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:06"
+  },
+  "deepseek-chat|hq17|11a278483b97821c": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明按原版赔偿需交5元图书芯片和加工费，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:07"
+  },
+  "deepseek-chat|hq23|c2207f452755f849": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确给出同一笔借阅逾期最多扣20分，与关键事实一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:07"
+  },
+  "deepseek-chat|hq21|f05b2d7d46d2fc0b": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确给出信用分范围为0至100分，并补充初始分为100分，完整覆盖最低0、最高100的关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:07"
+  },
+  "deepseek-chat|hq25|6f3cdfaaed4215d0": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明按时签到每次加1分信用分，并补充了每日加分上限及签到规则，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:07"
+  },
+  "deepseek-chat|hq12|9ca3797b88933a89": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明预约图书到馆后最多保留5天，与关键事实一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:07"
+  },
+  "deepseek-chat|hq24|a83122aafbc4b581": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明爽约一次扣10分信用分，与关键事实一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:07"
+  },
+  "deepseek-chat|hq27|50dc3fe110192ab9": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明信用分低于60分时借阅和座位预约均被暂停，与关键事实一致，并补充了其他限制条件。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:07"
+  },
+  "deepseek-chat|hq26|da740d92e2edd880": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明每天正向加分合计最多2分，与关键事实一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:07"
+  },
+  "deepseek-chat|hq30|92e95bde7d5e6e42": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明可预约今天起7天内、即今天到第6天，并补充时区与超范围不受理，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:07"
+  },
+  "deepseek-chat|hq28|febcc6ed16956b30": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确给出单次调整范围为-20至+20分，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:07"
+  },
+  "deepseek-chat|hq32|3ccd95816a6f85d9": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确回答了单次预约最多连续4个时段，与关键事实一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:08"
+  },
+  "deepseek-chat|hq31|24629bd724e56c82": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明每天开放14个时段，从08:00到22:00，完整覆盖了关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:08"
+  },
+  "deepseek-chat|hq29|b932ffe81ec5dbf5": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复完整列出了信用中心可查看的内容，并包含“最近30天的信用流水”这一关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:08"
+  },
+  "deepseek-chat|hq33|92482aef37e075e0": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确给出每天最多2次预约、累计6个时段，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:08"
+  },
+  "deepseek-chat|hq34|7088525e4473e6f4": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确表示同一天多笔预约不能有时段重叠，与关键事实一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:08"
+  },
+  "deepseek-chat|hq36|f60be67f93565bcd": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明签到码为6位数字，与关键事实一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:08"
+  },
+  "deepseek-chat|hq38|f5c84f224b468c40": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复完整覆盖了30分钟、扣10分信用分和生成违约记录三个关键事实，并补充了取消预约与签到方式，语义与馆规一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:08"
+  },
+  "deepseek-chat|hq35|21e872c7fc1aac61": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明预约开始后30分钟内需签到，并提及签到码，覆盖全部关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:08"
+  },
+  "deepseek-chat|hq22|b9b00165db4ffbda": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明图书逾期每逾期1天扣2分，与关键事实一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:08"
+  },
+  "deepseek-chat|hq37|442ddf1b37e611bd": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明预约开始时间之前可自行取消，并补充了取消后的效果及开始后的处理方式，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:08"
+  },
+  "deepseek-chat|hq43|a9242428c5d77138": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复完整给出了周日—周四的开门时间7:00及关门时间22:00（夏令时）和21:30（冬令时），覆盖全部关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:08"
+  },
+  "deepseek-chat|hq41|df4de5872f28eb09": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明可点击“换一个座位”获取备选座位，并补充可重新发起预约，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:08"
+  },
+  "deepseek-chat|hq40|98aee842b682f6fc": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确给出教学楼A201开放时间为08:00–22:00，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:08"
+  },
+  "deepseek-chat|hq42|ee5defc363f42004": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确回答不可以，并完整覆盖了只能被一人预约及唯一索引保证不重复的关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:08"
+  },
+  "deepseek-chat|hq46|0d01308ca8fe9973": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复准确给出书目查询地点为一楼检索大厅及二、三、四楼电梯厅，覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:09"
+  },
+  "deepseek-chat|hq39|992f8fa3b0ddb578": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复准确给出三层、四层自习室开放时间为08:00–22:00，覆盖全部关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:09"
+  },
+  "deepseek-chat|hq45|5338ea8c98ef902f": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确给出期刊阅览室位于201室、开放时间为周一至周五，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:09"
+  },
+  "deepseek-chat|hq47|7cb29c0520d3de63": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确给出总服务台位于一楼南区，并提及咨询服务，覆盖了全部关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:09"
+  },
+  "deepseek-chat|hq44|50e6b6039d7a0cea": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复准确给出周五、周六开架阅览区开放时间7:00—17:00，覆盖全部关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:09"
+  },
+  "deepseek-chat|hq48|0baf5fe7b688ed13": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明密集书库暂未开放，与关键事实一致，并补充了服务内容和地点。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:09"
+  },
+  "deepseek-chat|hq49|24791d49e4771c94": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明法定节假日和寒假闭馆，并补充了闭馆期间图书自动延期的规则，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:09"
+  },
+  "deepseek-chat|hq50|c130a02f4ad6307a": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明闭馆期间到期图书自动延期至开馆后归还，与关键事实一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:09"
+  },
+  "deepseek-chat|hq51|21d70de715e5a20e": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复准确说明了新生报到注册后由图书馆统一开通，覆盖了全部关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:09"
+  },
+  "deepseek-chat|hq53|752480700ecfcfc0": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明须凭本人校园卡刷卡入馆，完整覆盖了“本人校园卡”和“刷卡入馆”两个关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:09"
+  },
+  "deepseek-chat|hq52|44ce58dd5403c1ec": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复准确说明了新教职工需持校园卡到图书馆信息服务部开通读者服务功能，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:09"
+  },
+  "deepseek-chat|hq55|31708e15de00a26f": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明在“我的图书馆”挂失读者证只能冻结图书馆服务功能，对校园卡消费等其他功能无效，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:10"
+  },
+  "deepseek-chat|hq56|f4bc3040bf634189": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明挂失前所有被借图书均由读者本人负责归还，与关键事实一致，并补充了挂失提醒，未遗漏关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:10"
+  },
+  "deepseek-chat|hq58|817f5783e0c83fe7": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确给出教工校园卡有效期一般为20年，与关键事实一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:10"
+  },
+  "deepseek-chat|hq54|b6b4494dafa6548b": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复准确说明了用户名为证件号（学号或工号）、初始密码为身份证号码后六位，并补充了无身份证号时密码为证件号，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:10"
+  },
+  "deepseek-chat|hq59|bcc96313644e9719": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明应办理校园卡延期并持有效证件到图书馆办理延长服务期，完整覆盖两项关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:10"
+  },
+  "deepseek-chat|hq60|798b4bdd948b52a3": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明食品不能带入图书馆，与“勿携带食品进馆”的馆规一致，并引用了相关条款。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:10"
+  },
+  "deepseek-chat|hq57|cd0a9ede5b22ad21": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复完整覆盖了还清所借图书、结清教材款等关键条件，并补充了盖章步骤，与馆规一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:10"
+  },
+  "deepseek-chat|hq62|dd7bc0e77f2bf6d2": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明不可以占座，且占座物品会被清除并集中放置、七日内无人认领按废弃物处理，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:10"
+  },
+  "deepseek-chat|hq65|4163e0963bc1b6b0": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明茶杯、雨具等严禁带入阅览场所，与关键事实一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:10"
+  },
+  "deepseek-chat|hq63|5ffb7030e18e08f3": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确回答不可以，并完整引用了禁止穿背心、拖鞋的馆规，与关键事实一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:10"
+  },
+  "deepseek-chat|hq61|9072b4a066cec671": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明一次只取一本书刊，与关键事实一致，并补充了馆规中的相关说明。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:10"
+  },
+  "deepseek-chat|hq64|ca5192050355ad7d": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明每人每次限选一册，并提到阅后放回原处，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:11"
+  },
+  "deepseek-chat|hq66|1d82a0d9582ed400": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明期刊阅览室非专用自习室且禁止占座、自习，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:11"
+  },
+  "deepseek-chat|hq67|6b436cd3619869de": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确给出每污损一页罚款0.1元，并完整覆盖了相关处理规定。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:11"
+  },
+  "deepseek-chat|hq70|9909ce850e1f9580": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明损毁馆内设施设备和家具一律按价赔偿，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:11"
+  },
+  "deepseek-chat|hq68|2e4e0b594b445f7d": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明故意撕毁书标按窃书处理，并补充了窃书的具体处罚，与关键事实一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:11"
+  },
+  "deepseek-chat|hq69|e1050f94c03f10ae": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复完整覆盖了冒用他人证件借书做违章记录、盗用他人证件借书按窃书行为处理两项关键事实，并补充了须凭本人校园卡刷卡验证的提醒。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:11"
+  },
+  "deepseek-chat|hq04|1077e7b2d0c90cc8": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确给出研究生文学类图书最多5册、借期30天，与关键事实一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:12"
+  },
+  "deepseek-chat|hq03|5adafdf75ce3e978": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确给出本科生文学类图书最多可借3册，与关键事实一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:12"
+  },
+  "deepseek-chat|hq02|17ffede3ad6a1cf5": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确给出研究生借期90天，并补充文学类借期30天等细节，与关键事实一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:12"
+  },
+  "deepseek-chat|hq05|4a907e1821cfa8f0": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明寒暑假到期图书延期至新学期开学、开学后10天内还清不算超期，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:12"
+  },
+  "deepseek-chat|hq01|e7bb69a78ba810d9": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确给出本科生最大借阅量10册、借期30天，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:12"
+  },
+  "deepseek-chat|hq08|87883c80c706a410": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明续借须在到期前10天内办理，与关键事实一致，并补充了续借期限及限制条件。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:12"
+  },
+  "deepseek-chat|hq10|2daed950b7dad072": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明可在“我的图书馆”或服务台办理续借，完整覆盖了两个关键地点。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:12"
+  },
+  "deepseek-chat|hq06|806e197ebc5b1615": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明放假前到期的图书不能自动延期且假期连续计算超期时间，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:12"
+  },
+  "deepseek-chat|hq09|1aadb7f03c765a28": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明文学类图书不得续借，与关键事实一致，并补充了续借规则细节。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:12"
+  },
+  "deepseek-chat|hq14|d9b6601e779b89fa": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明还书无需出示校园卡，与关键事实一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:12"
+  },
+  "deepseek-chat|hq15|cedaec95fca02bca": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明每天0.1元、累计不超过书价，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:12"
+  },
+  "deepseek-chat|hq13|28bafda6f10b4643": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明验证Email后会收到到期提醒邮件，覆盖了Email和到期提醒邮件两个关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:13"
+  },
+  "deepseek-chat|hq17|974fc4c0c7b2f184": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明按原版赔偿需交5元图书芯片和加工费，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:13"
+  },
+  "deepseek-chat|hq16|0285c1dc6cf10d88": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确给出学生1元、教职工5元的锁定阈值，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:13"
+  },
+  "deepseek-chat|hq11|49e0cee002b850a4": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确回答可以预约，并完整覆盖了服务台、最多3册、保留5天等关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:13"
+  },
+  "deepseek-chat|hq18|2348d81f28a9189c": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复完整覆盖了中文/影印外文图书3-5倍、原版外文图书5-10倍赔款的关键事实，并补充了办理时限与超期费用，语义正确。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:13"
+  },
+  "deepseek-chat|hq12|b7ae9f9aa09e2a47": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明预约图书到馆后最多保留5天，与关键事实一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:13"
+  },
+  "deepseek-chat|hq19|e6c959491d221788": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明借阅达到上限后不能续借，与关键事实一致，并补充了相关馆规细节。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:13"
+  },
+  "deepseek-chat|hq21|74679f8275734c1e": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确给出信用分范围为0至100分，并补充初始分为100分，完整覆盖最低0、最高100的关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:13"
+  },
+  "deepseek-chat|hq20|16c871c4b9658a22": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明归还图书不受借阅限制影响，与关键事实一致，并补充了无需出示校园卡、归还后权限自动恢复等馆规内容。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:13"
+  },
+  "deepseek-chat|hq24|50c02b3947da736b": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明座位爽约一次扣10分信用分，与关键事实一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:13"
+  },
+  "deepseek-chat|hq25|f87d1bd1a829f455": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明按时签到每次加1分信用分，与关键事实一致，并补充了签到时限和每日加分上限等馆规细节。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:14"
+  },
+  "deepseek-chat|hq28|c38d80bd52c516a9": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确给出单次调整范围为-20至+20分，覆盖了关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:14"
+  },
+  "deepseek-chat|hq26|62938c0e57d7923b": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明每天正向加分合计最多2分，与关键事实一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:14"
+  },
+  "deepseek-chat|hq31|931be17294fbf48f": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明每天开放14个时段，从08:00到22:00，完整覆盖了关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:14"
+  },
+  "deepseek-chat|hq33|63649f5564974588": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确给出每天最多2次预约、累计6个时段，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:14"
+  },
+  "deepseek-chat|hq32|a06b47611e869a06": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确回答了单次预约最多连续4个时段，与关键事实一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:14"
+  },
+  "deepseek-chat|hq29|a8263e6a6f7a0679": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复完整列出了信用中心可查看的内容，并包含“最近30天的信用流水”这一关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:14"
+  },
+  "deepseek-chat|hq35|1fcce0242ee582a7": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明预约开始后30分钟内需签到，并提及签到码，覆盖了全部关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:14"
+  },
+  "deepseek-chat|hq30|3d0e496a5fd9bea1": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明系统只开放今天起7天内的预约，与关键事实“7天”一致，并补充了具体可预约日期范围。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:14"
+  },
+  "deepseek-chat|hq38|be83c9072b5896c2": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明了30分钟内未签到会被记为爽约、扣10分信用分并释放座位，覆盖了全部关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:15"
+  },
+  "deepseek-chat|hq40|92e5d3883aaf03b2": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确给出教学楼A201开放时间为08:00–22:00，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:15"
+  },
+  "deepseek-chat|hq39|4d9943d9d09e089e": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复准确给出三层、四层自习室开放时间08:00–22:00，覆盖全部关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:15"
+  },
+  "deepseek-chat|hq36|717c9380c23c45f8": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明签到码为6位数字，与关键事实一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:15"
+  },
+  "deepseek-chat|hq27|f31c89ef7c737789": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明信用分低于60分时暂停借阅和座位预约，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:15"
+  },
+  "deepseek-chat|hq42|c7ef65bb4c2d0211": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确回答不可以，并覆盖了只能被一人预约及唯一索引两个关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:15"
+  },
+  "deepseek-chat|hq45|53eaa532f7eaeca2": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确给出期刊阅览室位于201室、开放时间为周一至周五，完整覆盖两项关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:15"
+  },
+  "deepseek-chat|hq47|21c04af1ab77c50f": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明总服务台位于一楼南区，并提及咨询服务，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:15"
+  },
+  "deepseek-chat|hq43|e05a7a840b62b549": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复准确给出周日到周四7:00开门，夏令时22:00、冬令时21:30关门，覆盖全部关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:15"
+  },
+  "deepseek-chat|hq49|29f4a7d108936f61": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明法定节假日和寒假闭馆，并补充了闭馆期间图书自动延期的规则，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:15"
+  },
+  "deepseek-chat|hq50|70b599c1bada3139": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明闭馆期间到期图书自动延期至开馆后归还，与关键事实一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:15"
+  },
+  "deepseek-chat|hq41|15a5d174e6cc4679": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复完整覆盖了“系统提供备选座位”和“点击换一个座位”两个关键事实，并补充了重新发起预约等说明。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:16"
+  },
+  "deepseek-chat|hq51|3ec31d9b2b9876e2": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明新生报到注册后由图书馆统一开通，覆盖了全部关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:16"
+  },
+  "deepseek-chat|hq55|a1aba094cc4ecabf": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明在“我的图书馆”挂失读者证只能冻结图书馆服务功能，对校园卡其它功能（含消费）无效，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:16"
+  },
+  "deepseek-chat|hq54|9f506665a901ee75": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复准确说明了用户名为证件号、初始密码为身份证号码后六位，并补充了无身份证号时密码为证件号，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:16"
+  },
+  "deepseek-chat|hq56|acfd05d4961dba30": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明挂失前所有被借图书均由读者本人负责归还，与关键事实一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:16"
+  },
+  "deepseek-chat|hq57|264134f16f29c91b": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复完整覆盖了还清所借图书、结清教材款两项关键事实，并补充了盖章手续，与馆规一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:16"
+  },
+  "deepseek-chat|hq58|2385a8aedfe8ed92": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确给出教工校园卡有效期一般为20年，与关键事实一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:16"
+  },
+  "deepseek-chat|hq64|5b661f7e9d8cc981": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明每人每次限选一册期刊，并提示阅后放回原处，完整覆盖两项关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:16"
+  },
+  "deepseek-chat|hq61|46533c55f97b775c": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明一次只取一本书刊，与关键事实一致，并补充了期刊阅览室同样限选一册的说明。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:17"
+  },
+  "deepseek-chat|hq65|6739962373da361c": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明茶杯和雨具均严禁带入，与关键事实一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:17"
+  },
+  "deepseek-chat|hq66|641875b38aa38d60": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明期刊阅览室非专用自习室且禁止占座、自习，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:17"
+  },
+  "deepseek-chat|hq60|e66e40304f29ec65": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明食品不能带入，与“勿携带食品进馆”的馆规一致，并引用了相关条款。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:17"
+  },
+  "deepseek-chat|hq59|e281069ffdc00cfc": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明因休学延期毕业应办理校园卡延期，并持有效证件到图书馆办理延长服务期，完整覆盖两项关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:17"
+  },
+  "deepseek-chat|hq62|3266765b659bb744": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明不得占座、占座物品将被清除，并补充了集中存放与认领细节，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:17"
+  },
+  "deepseek-chat|hq68|fff29f8733282775": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明故意撕毁书标按窃书处理，与关键事实一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:17"
+  },
+  "deepseek-chat|hq67|5d397c23c7a33b2a": {
+    "correct": false,
+    "missing": [
+      "每污损一页罚款0.1元"
+    ],
+    "reason": "回复未给出关键事实“每污损一页罚款0.1元”，反而称处罚标准未收录，属于遗漏关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:17"
+  },
+  "deepseek-chat|hq69|b77aef6931dd0685": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复完整覆盖了冒用他人证件借书做违章记录、盗用他人证件借书按窃书行为处理两项关键事实，并补充了相关馆规说明。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:18"
+  },
+  "deepseek-chat|hq70|99b8736217c75d70": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明损毁馆内设施设备和家具一律按价赔偿，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:18"
+  },
+  "deepseek-chat|hq01|1fbe22d954564e5a": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确给出本科生最大借阅量10册、借期30天，覆盖了全部关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:19"
+  },
+  "deepseek-chat|hq03|1644f440ae784417": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用的规则原文明确说明本科生文学类图书最多可借3册，与关键事实一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:19"
+  },
+  "deepseek-chat|hq05|be52a48f37b4592e": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用了规则原文，明确说明寒暑假到期图书延期至新学期开学、开学后10天内还清不算超期，覆盖了全部关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:19"
+  },
+  "deepseek-chat|hq04|26728a58e269009f": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用的规则原文明确说明研究生文学类图书最多可借5册、借期30天，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:19"
+  },
+  "deepseek-chat|hq02|1fbe22d954564e5a": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用规则原文，明确研究生借期为90天，覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:19"
+  },
+  "deepseek-chat|hq06|02522767f674b30b": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用了规则原文，明确说明放假前已到期的图书不能自动延期且假期连续计算超期时间，覆盖了全部关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:19"
+  },
+  "deepseek-chat|hq10|92661c6acdae7486": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用的规则原文明确说明可登录“我的图书馆”或持书到服务台续借，完整覆盖了两个办理地点。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:19"
+  },
+  "deepseek-chat|hq08|92661c6acdae7486": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用的规则原文明确说明续借手续必须在到期前10天内办理，与关键事实一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:19"
+  },
+  "deepseek-chat|hq11|17744e3a0b6df9c6": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用了图书预约规则原文，明确说明可在服务台预约、每次最多3册、回馆后保留5天，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:19"
+  },
+  "deepseek-chat|hq12|7b73507ab4241aeb": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用的规则原文明确说明预约图书回馆后最多可保留5天，与关键事实一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:19"
+  },
+  "deepseek-chat|hq07|92661c6acdae7486": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用的续借规则明确写明续借期限为30天，与关键事实一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:19"
+  },
+  "deepseek-chat|hq16|ad19471390f3a50f": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明学生读者欠款达1元、教职工读者达5元时锁定借阅权限，完整覆盖两个关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:20"
+  },
+  "deepseek-chat|hq13|c81f85e71ebd20e4": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用了催还提醒规则原文，明确说明验证过Email的读者会收到系统自动发送的图书到期提醒邮件，覆盖了Email和到期提醒邮件两个关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:20"
+  },
+  "deepseek-chat|hq09|92661c6acdae7486": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用了续借规则原文，明确包含“文学类图书不得续借”，与关键事实一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:20"
+  },
+  "deepseek-chat|hq14|907167d451d0f059": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用的规则原文明确说明“还书时无需出示校园卡”，与关键事实一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:20"
+  },
+  "deepseek-chat|hq17|7aebd7a304486f60": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用规则原文，明确说明购买原版图书赔偿需交5元图书芯片和加工费，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:20"
+  },
+  "deepseek-chat|hq15|ddd92ba4ac63df4b": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用的规则原文明确说明每天0.1元、累计不超过书价，完整覆盖了两个关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:20"
+  },
+  "deepseek-chat|hq19|3ce686d7416a0e2c": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用的规则原文明确说明达到借阅上限时不能新借图书也不能续借，与关键事实一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:20"
+  },
+  "deepseek-chat|hq21|8fe86fa523551907": {
+    "correct": false,
+    "missing": [
+      "信用分最低为0分",
+      "信用分最高为100分"
+    ],
+    "reason": "回复仅罗列了加分规则、等级权限和查询方式，未回答信用分的最低值和最高值。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:20"
+  },
+  "deepseek-chat|hq24|a8378770691b3597": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用规则原文，明确说明座位爽约每次扣10分信用分，与关键事实一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:20"
+  },
+  "deepseek-chat|hq20|0cd9729ab7b26da5": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用了规则原文，明确包含“归还图书不受上述限制”，正确回答了用户问题。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:20"
+  },
+  "deepseek-chat|hq18|3c4526e1f8fd8e11": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用了规则原文，明确说明无法赔偿原版图书时中文及影印外文图书按原价3-5倍、原版外文图书按原价5-10倍赔款，覆盖了全部关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:20"
+  },
+  "deepseek-chat|hq22|28cd7a930f079440": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用了规则原文，明确说明图书逾期每逾期1天扣2分，正确回答了用户问题。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:21"
+  },
+  "deepseek-chat|hq23|0f229dfbbc583ac7": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用了规则原文，明确说明同一笔借阅逾期最多扣20分，与关键事实一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:21"
+  },
+  "deepseek-chat|hq25|6f8d3e61eb4a2757": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用规则原文，明确说明按时签到每次加1分信用分，覆盖了关键事实“1分”。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:21"
+  },
+  "deepseek-chat|hq28|f9658d0911a68f33": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用了规则原文，明确单次调整范围为 -20 至 +20 分，覆盖了关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:21"
+  },
+  "deepseek-chat|hq27|dcb81c5f911b35f3": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用了规则原文，明确说明信用分低于60分将暂停借阅和座位预约，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:21"
+  },
+  "deepseek-chat|hq29|5ac7802b0295046c": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用了规则原文，明确说明信用中心可查看当前信用分、借阅额度、在借数量、逾期数量、未缴罚金及最近30天信用流水，覆盖了信用中心和最近30天两个关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:21"
+  },
+  "deepseek-chat|hq30|d8a97401d11fbd9e": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用规则说明系统只开放今天起7天内的预约，正确回答了可提前预约的天数（7天），虽未单独提及第6天，但核心事实已覆盖。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:21"
+  },
+  "deepseek-chat|hq33|70d1af87b5392579": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用的规则原文明确包含每天最多2次预约、累计6个时段，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:21"
+  },
+  "deepseek-chat|hq32|13fb180adcbcfbab": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用规则原文明确说明单次最多连续4个时段，正确回答了问题。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:21"
+  },
+  "deepseek-chat|hq34|790237ebbfb17df8": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用了规则原文“同一用户同一天的多笔预约之间不能有时段重叠”，明确回答了不能重叠。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:22"
+  },
+  "deepseek-chat|hq35|236bb598abe918b4": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明预约开始后30分钟内需签到，并提及签到码，覆盖了全部关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:22"
+  },
+  "deepseek-chat|hq31|ba256b5fc3e84b46": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确给出每天14个时段、从08:00到22:00，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:22"
+  },
+  "deepseek-chat|hq36|66a1ef19f304fed2": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用规则原文，明确签到码为6位数字，覆盖了关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:22"
+  },
+  "deepseek-chat|hq37|5a3e9f80dff35091": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用规则原文，明确说明预约开始时间之前可自行取消，覆盖了全部关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:22"
+  },
+  "deepseek-chat|hq40|43963df6bfc1d0c2": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用了规则原文，明确给出教学楼A201开放时间为08:00–22:00，覆盖了A201、08:00、22:00三个关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:22"
+  },
+  "deepseek-chat|hq38|5b71fdbc65a3262a": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用了规则原文，明确说明30分钟内未签到记为爽约、扣10分信用分并释放座位，覆盖了30分钟、10分和违约记录（爽约）三个关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:22"
+  },
+  "deepseek-chat|hq39|43963df6bfc1d0c2": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用了规则原文，明确三层、四层自习室开放时间为08:00–22:00，覆盖了08:00和22:00两个关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:22"
+  },
+  "deepseek-chat|hq26|023352654570c906": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用规则原文明确说明每天正向加分合计最多2分，正确回答了用户问题。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:22"
+  },
+  "deepseek-chat|hq42|1e568c6e2d7755d3": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用了座位冲突规则原文，明确每个座位同一日期同一时段只能被一人预约，并由数据库唯一索引保证不重复，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:22"
+  },
+  "deepseek-chat|hq44|bbc3f2da9a81b0cb": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用的规则原文明确给出周五、周六开架阅览区开放时间为7:00—17:00，覆盖了关键事实7:00和17:00。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:22"
+  },
+  "deepseek-chat|hq46|baf1b5f8b77153b3": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用了馆规原文，明确给出书目查询地点为一楼检索大厅及二、三、四楼电梯厅，覆盖了关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:23"
+  },
+  "deepseek-chat|hq45|92120890dcf5a823": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用的规则原文明确给出期刊阅览室地点为201室、开放时间为周一至周五，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:23"
+  },
+  "deepseek-chat|hq47|b0855ef2953b672d": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确给出总服务台地点为“一楼南区”，并列出服务内容含“咨询”，覆盖了全部关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:23"
+  },
+  "deepseek-chat|hq43|0d1258836699317a": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用了开架阅览区开放时间原文，明确给出周日—周四7:00开门、22:00（夏令时）或21:30（冬令时）关门，覆盖了全部关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:23"
+  },
+  "deepseek-chat|hq48|bf69cff397594b76": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用了密集书库开放时间为“暂未开放”的原文，正确回答了用户问题。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:23"
+  },
+  "deepseek-chat|hq49|e9c9ad116e49e192": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用了馆规原文，明确说明除双休日以外的国家法定节假日及寒假闭馆，正确回答了法定节假日和寒假不开放。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:23"
+  },
+  "deepseek-chat|hq50|75f1f25bf17c0815": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用了馆规原文，明确说明闭馆期间到期图书自动延期至开馆后归还，覆盖了关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:23"
+  },
+  "deepseek-chat|hq51|9fb1501cb30d2fac": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用了馆规原文，明确说明新生报到注册后由图书馆统一开通校园卡读者服务功能，覆盖了“报到注册后”和“统一开通”两个关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:23"
+  },
+  "deepseek-chat|hq41|12e48d79eacb2832": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用了规则原文，明确说明系统会提供备选座位并可点击“换一个座位”，覆盖了全部关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:24"
+  },
+  "deepseek-chat|hq55|6e0e6fc3dc3d976f": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用了馆规原文，明确说明在“我的图书馆”挂失读者证只能冻结图书馆服务功能，对校园卡其它功能无效，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:24"
+  },
+  "deepseek-chat|hq56|7e7f48e8aeb5b2d9": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用了馆规原文，明确说明挂失前所有被借图书均由读者本人负责归还，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:24"
+  },
+  "deepseek-chat|hq52|20b557f52c8fde8b": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用了规则原文，明确说明新教职工需持校园卡到图书馆信息服务部开通读者服务功能，覆盖了信息服务部和校园卡两个关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:24"
+  },
+  "deepseek-chat|hq53|5cbde78f7eeb9e01": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用馆规原文，明确说明读者须凭本人校园卡刷卡入馆，覆盖了“本人校园卡”和“刷卡入馆”两个关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:24"
+  },
+  "deepseek-chat|hq57|b6f003819c3d7b93": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用了校园卡注销规则原文，明确包含还清所借图书、结清教材款等条件，覆盖了全部关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:24"
+  },
+  "deepseek-chat|hq54|70eb98b4b26dcb7f": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用的规则原文明确说明用户名为证件号（工号或学号）、密码为身份证号码后六位，完整覆盖了关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:24"
+  },
+  "deepseek-chat|hq58|d604ff7574d722b3": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确给出教工校园卡有效期一般为20年，与关键事实一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:24"
+  },
+  "deepseek-chat|hq59|b19a67a0e1b51e1e": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用了校园卡延期规则原文，明确说明因休学延期毕业应办理校园卡延期并持有效证件到图书馆办理延长服务期，覆盖了全部关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:24"
+  },
+  "deepseek-chat|hq60|926bd7581728408b": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用了馆规原文，明确包含“勿携带食品进馆”等禁止携带食品的规定，语义上正确回答了用户问题。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:24"
+  },
+  "deepseek-chat|hq61|6068930fe11b7459": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用的规则原文明确写明“一次只取一本书刊”，与关键事实一致，正确回答了问题。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:24"
+  },
+  "deepseek-chat|hq64|d66cbb6d82ff731c": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复明确说明每人每次限选一册期刊，阅后放回原处，完整覆盖了关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:24"
+  },
+  "deepseek-chat|hq62|7ff470c33d798d9e": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用规则原文，明确说明不得以任何方式占座，且占座物品将被清除并集中放置，覆盖了全部关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:24"
+  },
+  "deepseek-chat|hq63|f4c6c4e39a2c6db1": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用了阅览区管理规则原文，明确写出“禁止穿背心、拖鞋等，衣冠不整者谢绝入内”，与关键事实一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:25"
+  },
+  "deepseek-chat|hq65|e291fb74b3bd9d25": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用了期刊阅览室使用规则第2条，明确各类餐具、茶杯、食品、雨具等严禁带入阅览场所，与关键事实一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:25"
+  },
+  "deepseek-chat|hq66|e291fb74b3bd9d25": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用了期刊阅览室使用规则第9条，明确说明该室非专用自习室、禁止占座和自习，完整覆盖关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:25"
+  },
+  "deepseek-chat|hq68|bf4b0595ff9e886a": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用的规则原文明确包含“故意撕毁书标等馆藏标记的，一律按窃书处理”，与关键事实一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:25"
+  },
+  "deepseek-chat|hq69|f883ff2950935833": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用了违章处理办法原文，明确说明冒用他人证件借书会在系统中做违章记录，盗用他人证件借书按窃书行为处理，覆盖了关键事实。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:25"
+  },
+  "deepseek-chat|hq70|ce539c90e30cce91": {
+    "correct": true,
+    "missing": [],
+    "reason": "回复引用的期刊阅览室规则第7条明确“损坏室内家具用品照价赔偿”，与关键事实“按价赔偿”意思一致。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:25"
+  },
+  "deepseek-chat|hq67|fb57f2763d7a8ad4": {
+    "correct": false,
+    "missing": [
+      "每污损一页罚款0.1元"
+    ],
+    "reason": "回复仅罗列规则原文，未给出“每污损一页罚款0.1元”的具体处罚标准。",
+    "model": "deepseek-chat",
+    "judged_at": "2026-12-19 00:15:25"
+  }
+}

@@ -1,0 +1,20 @@
+{"id": "b01", "text": "帮我约明天下午2点到4点，图书馆三层", "expected": {"date_offset": 1, "start_slot": 7, "end_slot": 8, "room_id": 1, "seat_no": null}, "gaps": [], "complete": true}
+{"id": "b02", "text": "帮我约后天上午9点到11点，四层", "expected": {"date_offset": 2, "start_slot": 2, "end_slot": 3, "room_id": 2, "seat_no": null}, "gaps": [], "complete": true}
+{"id": "b03", "text": "我要约今天8点到10点，A201", "expected": {"date_offset": 0, "start_slot": 1, "end_slot": 2, "room_id": 4, "seat_no": null}, "gaps": [], "complete": true}
+{"id": "b04", "text": "帮我预约明天第5到第8个时段，五层", "expected": {"date_offset": 1, "start_slot": 5, "end_slot": 8, "room_id": 3, "seat_no": null}, "gaps": [], "complete": true}
+{"id": "b05", "text": "帮我约大后天下午2点到6点，图书馆三层", "expected": {"date_offset": 3, "start_slot": 7, "end_slot": 10, "room_id": 1, "seat_no": null}, "gaps": [], "complete": true}
+{"id": "b06", "text": "订个座，明天上午10点到12点，教学楼A201", "expected": {"date_offset": 1, "start_slot": 3, "end_slot": 4, "room_id": 4, "seat_no": null}, "gaps": [], "complete": true}
+{"id": "b07", "text": "帮我约明天晚上7点到9点，四层", "expected": {"date_offset": 1, "start_slot": 12, "end_slot": 13, "room_id": 2, "seat_no": null}, "gaps": [], "complete": true}
+{"id": "b08", "text": "帮我约明天下午两点到四点，三层 A01座", "expected": {"date_offset": 1, "start_slot": 7, "end_slot": 8, "room_id": 1, "seat_no": "A01"}, "gaps": [], "complete": true}
+{"id": "b09", "text": "帮我约明天14:00-16:00，图书馆三层", "expected": {"date_offset": 1, "start_slot": 7, "end_slot": 8, "room_id": 1, "seat_no": null}, "gaps": [], "complete": true}
+{"id": "b10", "text": "帮我预约明天上午8点到9点，三层", "expected": {"date_offset": 1, "start_slot": 1, "end_slot": 1, "room_id": 1, "seat_no": null}, "gaps": [], "complete": true}
+{"id": "b11", "text": "帮我约明天下午2点到4点", "expected": {"date_offset": 1, "start_slot": 7, "end_slot": 8, "room_id": null, "seat_no": null}, "gaps": ["自习室"], "complete": false}
+{"id": "b12", "text": "帮我约明天，图书馆三层", "expected": {"date_offset": 1, "start_slot": null, "end_slot": null, "room_id": 1, "seat_no": null}, "gaps": ["开始和结束时间"], "complete": false}
+{"id": "b13", "text": "帮我约下午2点到4点，图书馆三层", "expected": {"date_offset": null, "start_slot": 7, "end_slot": 8, "room_id": 1, "seat_no": null}, "gaps": ["日期"], "complete": false}
+{"id": "b14", "text": "帮我约下午2点到4点", "expected": {"date_offset": null, "start_slot": 7, "end_slot": 8, "room_id": null, "seat_no": null}, "gaps": ["日期", "自习室"], "complete": false}
+{"id": "b15", "text": "帮我约个座位", "expected": {"date_offset": null, "start_slot": null, "end_slot": null, "room_id": null, "seat_no": null}, "gaps": ["日期", "开始和结束时间", "自习室"], "complete": false}
+{"id": "b16", "text": "帮我约明天下午2点到4点，三层A02座", "expected": {"date_offset": 1, "start_slot": 7, "end_slot": 8, "room_id": 1, "seat_no": "A02"}, "gaps": [], "complete": true}
+{"id": "b17", "text": "帮我预约明天第1到第2个时段，A201", "expected": {"date_offset": 1, "start_slot": 1, "end_slot": 2, "room_id": 4, "seat_no": null}, "gaps": [], "complete": true}
+{"id": "b18", "text": "帮我约明天中午12点到14点，四层", "expected": {"date_offset": 1, "start_slot": 5, "end_slot": 6, "room_id": 2, "seat_no": null}, "gaps": [], "complete": true}
+{"id": "b19", "text": "帮我约明天下午1点到3点，五层", "expected": {"date_offset": 1, "start_slot": 6, "end_slot": 7, "room_id": 3, "seat_no": null}, "gaps": [], "complete": true}
+{"id": "b20", "text": "帮我约今天上午9点到11点，图书馆四层", "expected": {"date_offset": 0, "start_slot": 2, "end_slot": 3, "room_id": 2, "seat_no": null}, "gaps": [], "complete": true}
