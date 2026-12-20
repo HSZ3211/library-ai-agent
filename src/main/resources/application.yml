@@ -1,0 +1,55 @@
+server:
+  port: 8080
+  servlet:
+    encoding:
+      charset: UTF-8
+      force: true
+
+spring:
+  application:
+    name: library-backend
+  datasource:
+    url: jdbc:h2:mem:library;MODE=MySQL;DATABASE_TO_LOWER=TRUE;CASE_INSENSITIVE_IDENTIFIERS=TRUE;DB_CLOSE_DELAY=-1
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+    hikari:
+      maximum-pool-size: 20
+  sql:
+    init:
+      mode: always
+      encoding: UTF-8
+      schema-locations: classpath:db/schema-h2.sql
+      data-locations: classpath:db/data-h2.sql
+  jackson:
+    time-zone: Asia/Shanghai
+    date-format: yyyy-MM-dd HH:mm:ss
+  web:
+    resources:
+      add-mappings: true
+
+mybatis:
+  configuration:
+    map-underscore-to-camel-case: true
+    jdbc-type-for-null: NULL
+
+library:
+  jwt:
+    secret: ${JWT_SECRET:library-demo-jwt-secret-key-change-in-production-2026}
+    expire-hours: 8
+  ai:
+    base-url: ${AI_BASE_URL:http://127.0.0.1:8000}
+    internal-token: ${AI_INTERNAL_TOKEN:library-internal-token-change-me-32bytes-minimum}
+    connect-timeout-ms: 3000
+    read-timeout-ms: 45000
+  cors:
+    # 允许本机任意端口的 Vite 开发服务器（5173 被占用时会自动切到 5174、5175…）
+    allowed-origin-patterns: http://localhost:[*],http://127.0.0.1:[*]
+  agent:
+    # 演示临时调高（默认 20）；演示结束后恢复为 20
+    rate-limit-per-hour: 10000
+
+logging:
+  level:
+    com.example.library: info
+    com.example.library.mapper: warn
