@@ -7,6 +7,7 @@ import org.springframework.validation.FieldError;
 import org.springframework.web.bind.MethodArgumentNotValidException;
 import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
+import org.springframework.web.HttpRequestMethodNotSupportedException;
 
 @Slf4j
 @RestControllerAdvice
@@ -34,5 +35,10 @@ public class GlobalExceptionHandler {
     public ResponseEntity<Result<Object>> handleOther(Exception e) {
         log.error("Unhandled exception", e);
         return ResponseEntity.status(500).body(Result.fail(ErrorCode.SERVER_ERROR, "服务器内部错误"));
+    }
+    @ExceptionHandler(HttpRequestMethodNotSupportedException.class)
+    public ResponseEntity<Result<Object>> handleMethodNotSupported(HttpRequestMethodNotSupportedException e) {
+        return ResponseEntity.status(405)
+                .body(Result.fail(ErrorCode.METHOD_NOT_ALLOWED, "请求方法不支持：" + e.getMethod()));
     }
 }

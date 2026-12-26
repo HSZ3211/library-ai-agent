@@ -5,6 +5,7 @@ public final class ErrorCode {
     public static final int UNAUTHORIZED = 40100;
     public static final int FORBIDDEN = 40300;
     public static final int NOT_FOUND = 40400;
+    public static final int METHOD_NOT_ALLOWED = 40500;
     public static final int COPY_UNAVAILABLE = 40901;
     public static final int SEAT_CONFLICT = 40902;
     public static final int LIMIT_EXCEEDED = 40903;
@@ -24,6 +25,7 @@ public final class ErrorCode {
         if (code == UNAUTHORIZED) return 401;
         if (code == FORBIDDEN) return 403;
         if (code == NOT_FOUND) return 404;
+        if (code == METHOD_NOT_ALLOWED) return 405;
         if (code >= 40901 && code <= 40906) return 409;
         if (code == PROPOSAL_EXPIRED) return 410;
         if (code == RATE_LIMITED) return 429;
